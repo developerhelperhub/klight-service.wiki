@@ -1,3 +1,3 @@
-* [Home](Home.md)
+* [[Home]]
 * API Gateway
-  * [OpenResty Setup Locally](OpenResty-Setup-Locally.md)
+  * [[API Gateway#OpenResty Setup Locally]]
